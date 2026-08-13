@@ -1,220 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>S.Senthilnathan | Frontend Developer Portfolio</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="theme-toggle">
+    <button id="themeBtn" class="theme-btn" title="Toggle dark mode">🌙</button>
+  </div>
 
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo">My Personal Portfolio<span class="dot">.</span></a>
-      <ul class="nav-links">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <div class="page-header">
+    <h1>🌡️ Temperature Converter</h1>
+    <p>Convert between Celsius, Fahrenheit, and Kelvin instantly</p>
+  </div>
 
-  <!-- Hero Section -->
-  <section id="hero" class="hero">
-    <div class="hero-content">
-      <div class="avatar-wrapper">
-        <svg class="avatar-img" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="50" cy="50" r="48" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
-          <circle cx="50" cy="35" r="20" fill="#60a5fa"/>
-          <path d="M 20 85 C 20 60, 80 60, 80 85 Z" fill="#60a5fa"/>
-        </svg>
-      </div>
-      <p class="greeting">Hello, I'm</p>
-      <h1><span class="highlight">S. Senthilnathan</span></h1>
-      <h2>Frontend Developer &nbsp;|&nbsp; B.Tech IT Student</h2>
-      <div class="hero-btns">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="#contact" class="btn btn-outline">Let's Connect</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about section">
-    <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-card">
-        <p class="about-text">
-          I am a final-year B.Tech Information Technology student at <strong>Jeppiaar Engineering College</strong> specializing in Frontend Web Development. Having completed a practical internship with <strong>IBM</strong> focused on software testing and documentation, I blend strong technical fundamentals in C, C++, Python, HTML, CSS, and JavaScript with rigorous Quality Assurance practices to build high-quality, user-friendly web applications.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience" class="experience section">
-    <div class="container">
-      <h2 class="section-title">Internship Experience</h2>
-      <div class="timeline-card">
-        <div class="timeline-header">
-          <h3>Software Testing & Documentation Intern</h3>
-          <span class="company-name">🏢 IBM</span>
-        </div>
-        <ul class="experience-list">
-          <li>Executed structural software testing procedures to identify UI/UX edge cases and application bugs.</li>
-          <li>Prepared comprehensive technical documentation, test cases, and execution reports to streamline software quality assurance.</li>
-          <li>Collaborated closely with development workflows to ensure functionality aligned with design standards.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills section">
-    <div class="container">
-      <h2 class="section-title">Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <div class="skill-badge">HTML</div>
-          <h3>HTML5</h3>
-        </div>
-        <div class="skill-card">
-          <div class="skill-badge">CSS</div>
-          <h3>CSS3</h3>
-        </div>
-        <div class="skill-card">
-          <div class="skill-badge">JS</div>
-          <h3>JavaScript</h3>
-        </div>
-        <div class="skill-card">
-          <div class="skill-badge">PY</div>
-          <h3>Python</h3>
-        </div>
-        <div class="skill-card">
-          <div class="skill-badge">C/C++</div>
-          <h3>C / C++</h3>
-        </div>
-        <div class="skill-card">
-          <div class="skill-badge">QA</div>
-          <h3>Testing & Docs</h3>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="projects section">
-    <div class="container">
-      <h2 class="section-title">Featured Projects</h2>
-      <div class="projects-grid">
-        
-        <!-- Chess Game Project -->
-        <div class="project-card">
-          <div class="project-image">
-            <svg width="100%" height="200" xmlns="http://www.w3.org/2000/svg">
-              <rect width="100%" height="100%" fill="#1e293b"/>
-              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#60a5fa" font-size="18" font-family="sans-serif" font-weight="600">♟ Chess Game</text>
-            </svg>
-          </div>
-          <div class="project-info">
-            <h3>Chess Game Application</h3>
-            <p>A fully functional chess game with move validation, piece logic, and interactive gameplay. Built with clean code architecture and responsive UI for seamless user experience.</p>
-            <div class="tech-tags">
-              <span>JavaScript</span>
-              <span>HTML5</span>
-              <span>CSS3</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Senthilnathan-85/chess.git" target="_blank" class="btn btn-secondary">Source Code</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Calculator Project -->
-        <div class="project-card">
-          <div class="project-image">
-            <svg width="100%" height="200" xmlns="http://www.w3.org/2000/svg">
-              <rect width="100%" height="100%" fill="#1e293b"/>
-              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#60a5fa" font-size="18" font-family="sans-serif" font-weight="600">🧮 Calculator</text>
-            </svg>
-          </div>
-          <div class="project-info">
-            <h3>Advanced Calculator Application</h3>
-            <p>A sophisticated calculator with support for basic and advanced mathematical operations. Features intuitive UI, real-time calculations, and comprehensive error handling.</p>
-            <div class="tech-tags">
-              <span>JavaScript</span>
-              <span>HTML5</span>
-              <span>CSS3</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Senthilnathan-85/calculator.git" target="_blank" class="btn btn-secondary">Source Code</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Certifications Section -->
-  <section id="certifications" class="certifications section">
-    <div class="container">
-      <h2 class="section-title">Certifications</h2>
-      <div class="cert-grid">
-        <a href="./Images/AI FUNDAMENTAL.png" target="_blank" class="cert-card">
-          <img src="./Images/AI FUNDAMENTAL.png" alt="AI Fundamental Certificate" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-          <h3>AI Fundamental</h3>
-          <p>Completed comprehensive training in artificial intelligence fundamentals and applications.</p>
-        </a>
-        <a href="./Images/LIFE LONG PROFESSIONAL SKILL.png" target="_blank" class="cert-card">
-          <img src="./Images/LIFE LONG PROFESSIONAL SKILL.png" alt="Life Long Professional Skill Certificate" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-          <h3>Life Long Professional Skill</h3>
-          <p>Achieved certification in continuous professional development and skill enhancement.</p>
-        </a>
-        <a href="./Images/OOPS.png" target="_blank" class="cert-card">
-          <img src="./Images/OOPS.png" alt="OOPS Certificate" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-          <h3>OOPS Certificate</h3>
-          <p>Mastered Object-Oriented Programming concepts and principles.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact section">
-    <div class="container">
-      <h2 class="section-title">Get In Touch</h2>
-      <p class="contact-intro">I am currently open for Frontend Developer roles, Software Testing opportunities, and engineering roles!</p>
+  <div class="converter-container">
+    <div class="converter-card">
+      <h2>Temperature Converter</h2>
       
-      <div class="contact-card">
-        <div class="contact-details">
-          <p><strong>Name:</strong> S. Senthilnathan</p>
-          <p><strong>College:</strong> Jeppiaar Engineering College</p>
-          <p><strong>Email:</strong> <a href="mailto:senthilnathan@example.com" class="email-link">senthilnathan@example.com</a></p>
-        </div>
+      <div class="input-group">
+        <input type="number" id="tempInput" placeholder="Enter temperature..." step="any">
+        <select id="unitInput">
+          <option value="C">Celsius (°C)</option>
+          <option value="F">Fahrenheit (°F)</option>
+          <option value="K">Kelvin (K)</option>
+        </select>
+      </div>
 
-        <div class="social-links">
-          <a href="https://github.com/Senthilnathan-85" target="_blank" class="social-item">GitHub: @senthilnathan</a>
-          <a href="https://linkedin.com" target="_blank" class="social-item">LinkedIn: S. Senthilnathan</a>
-        </div>
+      <div id="errorMsg" class="error-message"></div>
+
+      <button id="convertBtn" class="btn">Convert</button>
+
+      <div id="results" class="results-container">
+     
       </div>
     </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <p>&copy; 2026 S. Senthilnathan. Built with HTML5 & CSS3.</p>
-  </footer>
+    <div class="history-card">
+      <div class="history-header">
+        <h3>History</h3>
+        <button id="clearHistoryBtn" class="clear-btn" title="Clear history">✕</button>
+      </div>
+      <div id="historyList" class="history-list">
+        <p class="empty-history">No conversions yet</p>
+      </div>
+    </div>
+  </div>
 
+  <script src="script.js"></script>
 </body>
 </html>

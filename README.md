@@ -1,35 +1,37 @@
-# 🚀 Personal Portfolio Website
+# 🌡️ Temperature Converter Tool
 
-A clean, responsive, and modern personal portfolio website built with HTML5 and CSS3. This digital résumé showcases my academic background, technical skills, featured web development projects, professional certifications, and direct contact details.
-
----
-
-## ✨ Key Features
-
-- **Personalized Hero Section:** Introduces my name, role title, background, and quick navigation links.
-- **Interactive Projects Showcase:** Displays key projects with descriptions, technology tags, and direct source code links to GitHub.
-- **Certifications Showcase:** Visual layout featuring certificates for AI Fundamentals, Professional Skills, and Object-Oriented Programming (OOPs).
-- **Glassmorphism UI & Modern Design:** Dark navy theme (`#0f172a`) with smooth card hover animations, glowing borders, and modern typography (*Inter* font).
-- **100% Fully Responsive:** Custom CSS media queries ensure smooth layout adjustments across desktop, tablet, and mobile devices.
-- **Smooth Navigation:** Fixed navigation bar with auto-blur backdrop and smooth section scrolling.
+A responsive, interactive web application built with HTML5, CSS3, and Vanilla JavaScript that converts temperatures between Celsius, Fahrenheit, and Kelvin in real time with comprehensive input validation.
 
 ---
 
-## 📸 Screenshots / Demo
+## ✨ Features
 
-![Portfolio Banner](https://via.placeholder.com/800x400?text=Personal+Portfolio+Preview)
+- **Multi-Unit Support:** Convert seamlessly between Celsius (°C), Fahrenheit (°F), and Kelvin (K).
+- **Simultaneous Output:** Displays converted values for all three scales at once upon calculation.
+- **Strict Input Validation:** Prevents invalid submissions (empty fields, non-numeric characters, and special symbols).
+- **Physical Boundary Checking:** Automatically detects and rejects impossible temperature inputs below Absolute Zero:
+  - Below `-273.15 °C`
+  - Below `-459.67 °F`
+  - Below `0 K`
+- **Clean UI Layout:** Centered, intuitive card interface with clear callouts for errors and results.
 
 ---
 
-## Tools Used
-## HTML5
-## CSS 3 
+## 🧮 Conversion Formulas Used
 
+- **Celsius to Fahrenheit:** $F = (C \times \frac{9}{5}) + 32$
+- **Celsius to Kelvin:** $K = C + 273.15$
+- **Fahrenheit to Celsius:** $C = (F - 32) \times \frac{5}{9}$
+- **Kelvin to Celsius:** $C = K - 273.15$
 
+---
 
+## TOOLS USED
 
-## Done by
-## SENTHILNATHAN.S
+  ## Html5 
+  ## Css3
+  ## Javascript (vannila)
 
-
-
+ ---
+ ## Done by
+ ## SENTHILNATHAN.S
